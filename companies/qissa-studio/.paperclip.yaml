@@ -1,0 +1,97 @@
+schema: paperclip/v1
+agents:
+  showrunner:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        QISSA_DATA_DIR:
+          kind: plain
+          requirement: optional
+          default: "~/qissa-data"
+          description: Shared folder for the outside-spend ledger. Must be the same for every agent.
+        QISSA_MONTHLY_CAP_USD:
+          kind: plain
+          requirement: optional
+          default: "20"
+          description: Monthly cap for outside spend (images, video, voice) in USD.
+  trend-researcher:
+    adapter:
+      type: claude_local
+  head-writer:
+    adapter:
+      type: claude_local
+  producer:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        FAL_KEY:
+          kind: secret
+          requirement: required
+          description: fal.ai API key for image and video generation.
+        GOOGLE_TTS_API_KEY:
+          kind: secret
+          requirement: required
+          description: Google Cloud API key with the Text-to-Speech API enabled (Arabic voices).
+        QISSA_VIDEO_MODEL:
+          kind: plain
+          requirement: optional
+          description: fal image-to-video model id, chosen during the studio setup check.
+        QISSA_VIDEO_USD_PER_SEC:
+          kind: plain
+          requirement: optional
+          default: "0.05"
+          description: Price per second of the chosen video model, used for the spend check.
+        QISSA_DATA_DIR:
+          kind: plain
+          requirement: optional
+          default: "~/qissa-data"
+          description: Shared folder for the outside-spend ledger. Must be the same for every agent.
+        QISSA_MONTHLY_CAP_USD:
+          kind: plain
+          requirement: optional
+          default: "20"
+          description: Monthly cap for outside spend (images, video, voice) in USD.
+  qa-editor:
+    adapter:
+      type: claude_local
+  publisher:
+    adapter:
+      type: claude_local
+  growth-analyst:
+    adapter:
+      type: claude_local
+    inputs:
+      env:
+        QISSA_DATA_DIR:
+          kind: plain
+          requirement: optional
+          default: "~/qissa-data"
+          description: Shared folder for the outside-spend ledger. Must be the same for every agent.
+        QISSA_MONTHLY_CAP_USD:
+          kind: plain
+          requirement: optional
+          default: "20"
+          description: Monthly cap for outside spend (images, video, voice) in USD.
+routines:
+  weekly-plan:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 9 * * 6"
+        timezone: Asia/Riyadh
+  weekly-trend-brief:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 10 * * 5"
+        timezone: Asia/Riyadh
+  daily-publish:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 18 * * *"
+        timezone: Asia/Riyadh
+  daily-metrics:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 23 * * *"
+        timezone: Asia/Riyadh

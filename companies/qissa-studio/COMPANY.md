@@ -20,8 +20,8 @@ still images with slow zoom and pan, up to 3 short AI video clips for the key mo
 voice and burned-in Arabic captions. It costs about USD 1 to 1.50 per episode.
 
 The Showrunner (CEO) runs the studio. A Trend Researcher feeds ideas, the Head Writer writes,
-the Producer makes the video, the QA Editor checks it, the Publisher posts it, and the Growth
-Analyst measures results and looks for revenue.
+the Producer makes the video, the QA Editor checks it, the Publisher prepares a ready-to-post pack
+that the board (Sultan) posts by hand, and the Growth Analyst measures results and looks for revenue.
 
 House rules for every agent:
 

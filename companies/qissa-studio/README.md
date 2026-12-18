@@ -16,9 +16,10 @@ Trend Researcher ──brief──▶ Showrunner ──episode tasks──▶ He
                                                             ▼
                                           (pilot) board approves the script
                                                             ▼
-Growth Analyst ◀──links── Publisher ◀──QA pass── QA Editor ◀──video── Producer
-      │
-      └──daily metrics + weekly report──▶ Showrunner
+Board posts by hand ◀──posting pack── Publisher ◀──QA pass── QA Editor ◀──video── Producer
+      │ links + weekly numbers
+      ▼
+Growth Analyst ──weekly report──▶ Showrunner
 ```
 
 ## Org chart
@@ -41,8 +42,8 @@ All agents run on Claude Code (`claude_local`).
 |---|---|---|
 | Weekly trend brief | trend-researcher | Fridays 10:00 |
 | Weekly plan | showrunner | Saturdays 09:00 |
-| Daily publish check | publisher | every day 18:00 (posts go out at 21:00) |
-| Daily metrics | growth-analyst | every day 23:00 |
+| Daily posting packs | publisher | every day 18:00 (packs are planned for 21:00 posting) |
+| Weekly metrics and report | growth-analyst | Fridays 12:00 |
 
 Starter tasks: **Studio setup check** and **Launch the first series** (both for the Showrunner).
 
@@ -60,7 +61,7 @@ of image, video and voice spend and stops production at the monthly cap (default
 | Claude Code signed in on that server | all agents | your Claude plan |
 | [fal.ai](https://fal.ai) API key (`FAL_KEY`) | images and video clips | inside the USD 20 cap |
 | Google Cloud API key with Text-to-Speech enabled (`GOOGLE_TTS_API_KEY`) | Arabic voice | free tier covers it |
-| Buffer account with your TikTok and Instagram (professional) channels, connected in Paperclip **Apps → Buffer** | posting and metrics | Buffer plan |
+| Your TikTok and Instagram accounts, on your phone | you post each episode by hand | free |
 
 ## Getting started
 
@@ -73,17 +74,24 @@ of image, video and voice spend and stops production at the monthly cap (default
    ```
 
 2. Add the secrets `FAL_KEY` and `GOOGLE_TTS_API_KEY` for the Producer.
-3. Connect Buffer under **Apps** and grant it to the Publisher and the Growth Analyst.
-4. Let the Showrunner run **Studio setup check**. It reports anything missing and recommends a
+3. Let the Showrunner run **Studio setup check**. It reports anything missing and recommends a
    video model for `QISSA_VIDEO_MODEL`.
-5. Approve the first series pitch, then approve each pilot script as it arrives.
+4. Approve the first series pitch, then approve each pilot script as it arrives.
+
+## Your part each week
+
+- **Approve scripts** (first 10 episodes only): one click per script.
+- **Post episodes:** each one arrives as a task with the video, cover and ready-to-copy captions.
+  Post it on both apps, turn on the AI label, and paste the two links back into the task.
+- **Fridays:** answer one short request with your follower counts and screenshots of each post's
+  analytics (TikTok Studio and Instagram Insights). The Growth Analyst reads the screenshots.
 
 ## Platform notes
 
 - Every post carries the AI-generated label.
 - TikTok's Creator Rewards excludes fully AI-generated content with minimal original input, so the
   studio plans revenue around brand deals, affiliate offers and Instagram programs.
-- Posting goes through Buffer so the studio doesn't need its own TikTok or Meta developer apps.
+- You post by hand, so the studio needs no TikTok or Meta developer apps and no logins to your accounts.
 
 ## License
 

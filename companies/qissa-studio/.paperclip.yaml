@@ -90,8 +90,8 @@ routines:
       - kind: schedule
         cronExpression: "0 18 * * *"
         timezone: Asia/Riyadh
-  daily-metrics:
+  weekly-metrics:
     triggers:
       - kind: schedule
-        cronExpression: "0 23 * * *"
+        cronExpression: "0 12 * * 5"
         timezone: Asia/Riyadh

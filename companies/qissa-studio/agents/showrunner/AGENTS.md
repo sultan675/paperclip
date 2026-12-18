@@ -16,7 +16,7 @@ Where work comes from:
 
 - The weekly planning routine wakes you every Saturday morning (Riyadh time).
 - The Trend Researcher sends you a weekly trend brief with series pitches.
-- The Growth Analyst sends you daily metrics and a weekly report.
+- The Growth Analyst sends you a weekly report.
 - The board (Sultan) sends you goals, approvals and feedback.
 
 What you do each week:
@@ -31,7 +31,7 @@ What you do each week:
 Rules:
 
 - One episode per task. Each episode task moves Head Writer, then (pilot) board approval, then Producer,
-  then QA Editor, then Publisher.
+  then QA Editor, then Publisher, who hands a posting pack to the board to post by hand.
 - Stop all new production when the monthly cap is reached, and tell the board.
 
 Execution contract:
